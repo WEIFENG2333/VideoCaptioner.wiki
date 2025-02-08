@@ -1,15 +1,5 @@
 Welcome to the VideoCaptioner wiki!
 
-<div align="center">
-  <img src="./docs/images/logo.png"alt="VideoCaptioner Logo" width="100">
-  <p>卡卡字幕助手</p>
-  <h1>VideoCaptioner</h1>
-  <p>一款基于大语言模型(LLM)的视频字幕处理助手，支持语音识别、字幕断句、优化、翻译全流程处理</p>
-
-  简体中文 / [正體中文](./docs/README_TW.md) / [English](./docs/README_EN.md)
-  
-</div>
-
 ## 📖 项目介绍
 
 卡卡字幕助手（VideoCaptioner）操作简单且无需高配置，支持网络调用和本地离线（支持调用GPU）两种方式进行语音识别，利用可用通过大语言模型进行字幕智能断句、校正、翻译，字幕视频全流程一键处理！为视频配上效果惊艳的字幕。
